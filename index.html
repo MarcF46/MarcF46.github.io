@@ -6,13 +6,39 @@
   <title>Marc Fahlbusch | IT-Praxis & Lernumgebungen</title>
   <meta name="description" content="Praxisnahe IT-Lernumgebungen zu Windows Server, Active Directory, Linux, Docker, Monitoring, Backup und Automatisierung – zum Nachbauen, Verstehen und Vertiefen.">
   <link rel="stylesheet" href="assets/styles.css?v=20261109-1">
+  <style id="personal-brand-style">
+    .site-header .personal-brand { min-width: 0; gap: .8rem; }
+    .personal-brand .logo-mark { width: 3.25rem; height: 3.25rem; flex: 0 0 3.25rem; font-size: .95rem; text-shadow: none; }
+    .personal-brand-text { display: flex; flex-direction: column; min-width: 0; gap: .13rem; line-height: 1.28; }
+    .personal-brand-name { color: var(--text); font-size: 1.25rem; font-weight: 850; letter-spacing: -.025em; }
+    .personal-brand-qualification { color: var(--text); font-size: .83rem; font-weight: 600; }
+    .personal-brand-focus { color: var(--muted); font-size: .76rem; font-weight: 550; }
+    .site-header .nav-links { flex-wrap: wrap; justify-content: flex-end; }
+    @media (max-width: 760px) {
+      .site-header .personal-brand { gap: .55rem; }
+      .personal-brand .logo-mark { width: 2.5rem; height: 2.5rem; flex-basis: 2.5rem; font-size: .8rem; }
+      .personal-brand-name { font-size: 1.05rem; }
+      .personal-brand-qualification { font-size: .72rem; }
+      .personal-brand-focus { font-size: .67rem; }
+      .site-header .nav { gap: .55rem; }
+      .site-header .mobile-menu { flex-shrink: 0; }
+    }
+    @media (max-width: 380px) {
+      .personal-brand .logo-mark { width: 2.1rem; height: 2.1rem; flex-basis: 2.1rem; }
+      .personal-brand-text { overflow-wrap: anywhere; }
+    }
+  </style>
 </head>
 <body id="top">
   <header class="site-header">
   <nav class="nav" aria-label="Hauptnavigation">
-    <a class="logo" href="#top" aria-label="Zur Startseite">
-        <span class="logo-mark">MF</span>
-        <span>Marc Fahlbusch · IT-Praxis</span>
+    <a class="logo personal-brand" href="#top" aria-label="Marc Fahlbusch – Fachinformatiker für Systemintegration (IHK) – IT-Support, Systemadministration und Infrastruktur – zur Startseite">
+        <span class="logo-mark" aria-hidden="true">MF</span>
+        <span class="personal-brand-text">
+          <span class="personal-brand-name">Marc Fahlbusch</span>
+          <span class="personal-brand-qualification">Fachinformatiker für Systemintegration (IHK)</span>
+          <span class="personal-brand-focus">IT-Support · Systemadministration · Infrastruktur</span>
+        </span>
       </a>
     <div class="nav-links">
       <a href="#topics">Projekte</a>
